@@ -52,6 +52,8 @@ grep -RInE 'holtmeier|cedar|jcsolutions' --exclude-dir=node_modules --exclude-di
 
 Schema.org types such as `HousePainter` are trade data, not client names, and should stay in the painting pack.
 
+8. Photo drop zone, every client site by default: create the client in the upload portal registry (Worker `stokeleads-upload`, KV `REGISTRY`: `client:<sha256(token)>` = `{"slug","name","active":true}`, `slug:<slug>` = `{"tokenHash"}`), then add to `public/_redirects`: `/photos https://upload.stokeleads.com/c/<token> 302`. Verify `https://<site>/photos` lands on "Send job photos · <Client>". Tell the client that one link — never ask them to text/email originals.
+
 ## Develop
 
 ```bash
