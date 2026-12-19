@@ -54,6 +54,8 @@ Schema.org types such as `HousePainter` are trade data, not client names, and sh
 
 8. Photo drop zone, every client site by default: create the client in the upload portal registry (Worker `stokeleads-upload`, KV `REGISTRY`: `client:<sha256(token)>` = `{"slug","name","active":true}`, `slug:<slug>` = `{"tokenHash"}`), then add to `public/_redirects`: `/photos https://upload.stokeleads.com/c/<token> 302`. Verify `https://<site>/photos` lands on "Send job photos · <Client>". Tell the client that one link — never ask them to text/email originals.
 
+9. Share image: upload a 1200x630 JPG as `og.jpg` to the site's R2 folder (`media.stokeleads.com/<slug>/og.jpg`). og:image/twitter:image point there by default. Never AVIF/WebP — iMessage and other previewers won't render them and will grab a random page image instead.
+
 ## Develop
 
 ```bash
