@@ -466,6 +466,55 @@ footer .brand-logo{height:58px}
 .badge b{font-size:15px}
 .badge span{font-size:12.5px}
 @media(max-width:680px){.badge .seal{width:84px;height:84px}.badge{justify-content:flex-start}}
+/* meet the crew */
+.crew-head{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:end;margin-bottom:40px}
+.crew-head h2{font-size:clamp(38px,4vw,54px);line-height:1;margin:12px 0 0}
+.crew-head h2 em{font-style:normal;color:var(--copper)}
+.crew-head p{font-size:18px;color:var(--muted);line-height:1.55;margin:0}
+.crew-head p b{color:var(--text)}
+.crew-top{display:grid;grid-template-columns:1.55fr .85fr;gap:20px}
+.crew-owner{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-s);min-height:540px}
+.crew-owner>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.crew-owner .shade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 42%,rgba(10,13,17,.9))}
+.crew-owner .cap{position:absolute;left:0;right:0;bottom:0;padding:30px 34px;color:#fff}
+.crew-owner .role{font-size:12.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--copper2)}
+.crew-owner h3{font-size:38px;margin:6px 0 8px;line-height:1}
+.crew-owner .quote{font-size:19px;line-height:1.5;margin:0;max-width:560px;color:#eef1f4}
+.crew-owner .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.crew-owner .facts span{background:rgba(255,255,255,.14);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.22);padding:6px 12px;border-radius:999px;font-size:13px;font-weight:700}
+.crew-side{display:grid;gap:20px;grid-template-rows:1fr auto}
+.crew-portrait{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow-s);min-height:380px}
+.crew-portrait>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 22%}
+.crew-portrait .cap{position:absolute;left:14px;bottom:14px;background:rgba(12,15,19,.82);backdrop-filter:blur(4px);color:#fff;border-radius:12px;padding:12px 16px}
+.crew-portrait .cap b{display:block;font-size:17px}
+.crew-portrait .cap span{font-size:13px;color:#c3ccd6}
+.crew-note{background:var(--ink);color:#fff;border-radius:22px;padding:26px 28px}
+.crew-note h3{font-size:27px;margin:0 0 8px;line-height:1.05}
+.crew-note p{margin:0;color:#c3ccd6;font-size:15.5px;line-height:1.55}
+.crew-note p b{color:#fff}
+.crew-fun{display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:20px;margin-top:20px}
+.crew-fun figure{margin:0}
+.crew-fun .ph{border-radius:18px;overflow:hidden;box-shadow:var(--shadow-s);height:330px}
+.crew-fun img{width:100%;height:100%;object-fit:cover}
+.crew-fun figcaption{display:flex;gap:10px;align-items:baseline;padding:13px 4px 0;font-size:15.5px;line-height:1.4;color:var(--muted)}
+.crew-fun figcaption b{color:var(--text)}
+.crew-fun .n{font-family:"Barlow Condensed";font-weight:700;font-size:20px;color:var(--copper);flex:none}
+@media(max-width:1080px){
+  .crew-head{grid-template-columns:1fr;gap:16px}
+  .crew-top{grid-template-columns:1.25fr .9fr}
+  .crew-owner{min-height:480px}
+  .crew-fun .ph{height:280px}
+}
+@media(max-width:680px){
+  .crew-top,.crew-fun{grid-template-columns:1fr}
+  .crew-owner{min-height:460px}
+  .crew-owner .cap{padding:22px}
+  .crew-owner h3{font-size:32px}
+  .crew-owner .quote{font-size:17px}
+  .crew-portrait{min-height:420px}
+  .crew-fun .ph{height:320px}
+  .crew-fun figure:first-child .ph{height:250px}
+}
 </style>
 </head>
 <body>
@@ -805,6 +854,58 @@ footer .brand-logo{height:58px}
   </div>
 </section>
 
+<!-- ============ MEET THE CREW ============ -->
+<section id="crew">
+  <div class="wrap">
+    <div class="crew-head">
+      <div>
+        <div class="eyebrow">Meet the crew</div>
+        <h2>Serious about the slab.<br><em>Not about ourselves.</em></h2>
+      </div>
+      <p>No day labor, no mystery subcontractors. The people below are the people who show up — <b>our own W-2 crews, ACI-certified finishers, and a named foreman</b> on every job, from the first measure to the final walkthrough.</p>
+    </div>
+
+    <div class="crew-top">
+      <article class="crew-owner">
+        <img src="https://media.stokeleads.com/demo/copperline/c9572cdd248ef2da.webp" alt="Dan Mercer, founder of Copperline Concrete, holding rolled plans on a finished stamped driveway while his crew loads the truck behind him" loading="lazy">
+        <div class="shade"></div>
+        <div class="cap">
+          <div class="role">Meet the owner</div>
+          <h3>Dan Mercer, founder</h3>
+          <p class="quote">“I still walk every form before we pour. If I wouldn't park my own truck on it, we don't pour it.”</p>
+          <div class="facts"><span>Family-owned since 2005</span><span>On site for every pour</span><span>Signs every 20-year warranty</span></div>
+        </div>
+      </article>
+
+      <div class="crew-side">
+        <article class="crew-portrait">
+          <img src="https://media.stokeleads.com/demo/copperline/718c555e806da28c.webp" alt="Maya Torres, Copperline lead finisher, laughing on a job site in her charcoal Copperline shirt" loading="lazy">
+          <div class="cap"><b>Maya Torres</b><span>Lead finisher · runs the stamp crew (and the playlist)</span></div>
+        </article>
+        <div class="crew-note">
+          <h3>The crew your neighbors will ask about</h3>
+          <p>Uniformed, background-checked, and known by name in the reviews above. <b>“The crew treated our yard like their own”</b> is the sentence we hear most — we'd like to keep it that way.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="crew-fun">
+      <figure>
+        <div class="ph"><img src="https://media.stokeleads.com/demo/copperline/1ed97e66577ff389.webp" alt="A Copperline crew member jokingly measuring owner Dan Mercer's height with a tape measure while both laugh" loading="lazy"></div>
+        <figcaption><span class="n">01</span><span><b>Yes, we measure everything twice.</b> Dan included.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img src="https://media.stokeleads.com/demo/copperline/370aab0a56af9b76.webp" alt="Maya Torres posing ankle-deep in a fresh concrete pour, laughing, with Dan cracking up behind her" loading="lazy"></div>
+        <figcaption><span class="n">02</span><span><b>Quality control,</b> ankle-deep.</span></figcaption>
+      </figure>
+      <figure>
+        <div class="ph"><img src="https://media.stokeleads.com/demo/copperline/27d9ea9146ffa2fa.webp" alt="Maya Torres runway-strutting through a wet concrete pour in muddy boots while the crew laughs" loading="lazy"></div>
+        <figcaption><span class="n">03</span><span><b>The victory lap</b> happens before the sealer. We re-float after.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
 <!-- ============ PROCESS + WHY ============ -->
 <section class="dark" id="process">
   <div class="wrap">
@@ -960,12 +1061,12 @@ footer .brand-logo{height:58px}
         <li><a href="#services">Heated driveways</a></li></ul></div>
       <div><h4>Proof</h4><ul>
         <li><a href="#gallery">Recent jobs</a></li><li><a href="#before-after">Before &amp; after</a></li>
-        <li><a href="#reviews">612 reviews</a></li><li><a href="#process">Our process</a></li>
+        <li><a href="#reviews">612 reviews</a></li><li><a href="#crew">Meet the crew</a></li><li><a href="#process">Our process</a></li>
         <li><a href="#why">Why Copperline</a></li></ul></div>
       <div><h4>Service area</h4><ul>
         <li>South Hill</li><li>North Spokane</li><li>Spokane Valley</li><li>Liberty Lake</li><li>Mead</li><li>Cheney</li></ul></div>
     </div>
-    <div class="mock-note">Internal demo mockup — Copperline Concrete Co. is a fictitious Spokane company. Reviews, stats, jobs, before/after images, and phone number are illustrative placeholders for design review only. Not for public use.</div>
+    <div class="mock-note">Internal demo mockup — Copperline Concrete Co. is a fictitious Spokane company. Reviews, stats, jobs, crew, before/after images, and phone number are illustrative placeholders for design review only. Not for public use.</div>
   </div>
 </footer>
 
