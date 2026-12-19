@@ -515,6 +515,32 @@ footer .brand-logo{height:58px}
   .crew-fun .ph{height:320px}
   .crew-fun figure:first-child .ph{height:250px}
 }
+/* before/after realism: dull snapshot before vs warm, rich after */
+.ba-box>img:not(.before){filter:saturate(1.15) contrast(1.06) brightness(1.03)}
+.ba-box img.before{filter:saturate(.86) contrast(.97) brightness(.98);transform-origin:left center}
+.hero-ba-box img.before{transform:scale(1.05) rotate(-.5deg) translateY(3px)}
+.ba-wall .ba-card:nth-child(1) img.before{transform:scale(1.04) rotate(.4deg) translateY(-4px)}
+.ba-wall .ba-card:nth-child(2) img.before{transform:scale(1.05) rotate(-.5deg) translateY(4px)}
+.ba-wall .ba-card:nth-child(3) img.before{transform:scale(1.04) rotate(.45deg) translateY(3px)}
+.ba-wall .ba-card:nth-child(4) img.before{transform:scale(1.05) rotate(-.4deg) translateY(-3px)}
+.ba-wall .ba-card:nth-child(5) img.before{transform:scale(1.06) rotate(.55deg) translateY(5px)}
+/* review wall photos: 1 = full width, 2+ = large + stacked thumbs */
+.wall .rcard{border:1px solid #dfe3dc;border-radius:20px;padding:22px}
+.wall .rcard .stars{font-size:17px;letter-spacing:2px}
+.wall .rcard p{margin-top:10px}
+.wall .rcard p.rating-only{color:var(--muted);font-style:italic;font-size:15.5px}
+.rphotos{display:grid;gap:8px;margin-top:16px}
+.rphotos img{width:100%;height:100%;object-fit:cover;display:block;border-radius:13px;border:1px solid #e2e5de}
+.rphotos .rph{border-radius:13px;overflow:hidden}
+.rphotos.n1 .rph{aspect-ratio:4/3}
+.rphotos.n2,.rphotos.n3{grid-template-columns:1fr 1fr}
+.rphotos.n2 .rph:first-child,.rphotos.n3 .rph:first-child{grid-column:1/-1;aspect-ratio:16/10}
+.rphotos.n2 .rph:last-child{aspect-ratio:4/3;width:62%}
+.rphotos.n3 .rph:not(:first-child){aspect-ratio:4/3}
+.wall .rcard .who-row{display:flex;gap:12px;align-items:center;margin-top:18px;padding-top:16px;border-top:1px solid #eceee8}
+.wall .rcard .who-row b{font-size:16.5px;display:block;line-height:1.25}
+.wall .rcard .who-row .meta{font-size:13px;color:var(--muted);line-height:1.4}
+.wall .rcard .foot{margin-top:10px;flex-wrap:wrap;gap:6px 14px}
 </style>
 </head>
 <body>
@@ -595,7 +621,7 @@ footer .brand-logo{height:58px}
       <div class="float ba hero-ba" id="heroBa">
         <div class="ba-box hero-ba-box" style="--pos:50%">
           <img src="https://media.stokeleads.com/demo/copperline/a8b77cad3b6501df.webp" alt="After: new seamless stamped concrete driveway at dusk">
-          <img class="before" src="https://media.stokeleads.com/demo/copperline/2a126ec43f530c9b.webp" alt="Before: cracked, heaved concrete driveway">
+          <img class="before" src="https://media.stokeleads.com/demo/copperline/27655be721b3dbd7.webp" alt="Before: cracked, heaved concrete driveway">
           <div class="ba-tag b"><b>BEFORE</b></div>
           <div class="ba-tag a"><b>AFTER</b></div>
           <div class="ba-line"></div>
@@ -702,7 +728,7 @@ footer .brand-logo{height:58px}
         <h3>Driveway replacement · Spokane Valley</h3><p class="ba-sub">Cracked asphalt out, stamped concrete with a hand-colored border in — same house, four days apart.</p>
         <div class="ba-box" style="--pos:52%">
           <img src="https://media.stokeleads.com/demo/copperline/38fc34fa7c7042eb.webp" alt="After: stamped concrete, dark border">
-          <img class="before" src="https://media.stokeleads.com/demo/copperline/2ad464307350e4e0.webp" alt="Before: cracked asphalt & patches">
+          <img class="before" src="https://media.stokeleads.com/demo/copperline/9cee34b367bd3b2a.webp" alt="Before: cracked asphalt & patches">
           <div class="ba-tag b"><b>BEFORE</b>Cracked asphalt & patches</div>
           <div class="ba-tag a"><b>AFTER</b>Stamped concrete, dark border</div>
           <div class="ba-line"></div>
@@ -717,7 +743,7 @@ footer .brand-logo{height:58px}
         <h3>Three-car driveway · North Spokane</h3><p class="ba-sub">Heaved slabs and weeds in every joint, replaced with one seamless stamped slab.</p>
         <div class="ba-box" style="--pos:52%">
           <img src="https://media.stokeleads.com/demo/copperline/a8b77cad3b6501df.webp" alt="After: seamless architectural concrete">
-          <img class="before" src="https://media.stokeleads.com/demo/copperline/2a126ec43f530c9b.webp" alt="Before: cracked, heaved & weed-filled">
+          <img class="before" src="https://media.stokeleads.com/demo/copperline/27655be721b3dbd7.webp" alt="Before: cracked, heaved & weed-filled">
           <div class="ba-tag b"><b>BEFORE</b>Cracked, heaved & weed-filled</div>
           <div class="ba-tag a"><b>AFTER</b>Seamless architectural concrete</div>
           <div class="ba-line"></div>
@@ -732,7 +758,7 @@ footer .brand-logo{height:58px}
         <h3>Patio & outdoor living · South Hill</h3><p class="ba-sub">A patio nobody used becomes the room the family lives in all summer.</p>
         <div class="ba-box" style="--pos:52%">
           <img src="https://media.stokeleads.com/demo/copperline/2ed8f37342d74330.webp" alt="After: pergola patio & fire pit">
-          <img class="before" src="https://media.stokeleads.com/demo/copperline/331198080fdffc5b.webp" alt="Before: stained slab & plastic chairs">
+          <img class="before" src="https://media.stokeleads.com/demo/copperline/dcd0fc6bde619c1b.webp" alt="Before: stained slab & plastic chairs">
           <div class="ba-tag b"><b>BEFORE</b>Stained slab & plastic chairs</div>
           <div class="ba-tag a"><b>AFTER</b>Pergola patio & fire pit</div>
           <div class="ba-line"></div>
@@ -747,7 +773,7 @@ footer .brand-logo{height:58px}
         <h3>Walkway & steps · Mead</h3><p class="ba-sub">Trip hazards and puddles at the bottom step, gone — water runs off, not in.</p>
         <div class="ba-box" style="--pos:52%">
           <img src="https://media.stokeleads.com/demo/copperline/c0dbf700db68bc50.webp" alt="After: exposed aggregate, proper pitch">
-          <img class="before" src="https://media.stokeleads.com/demo/copperline/36ab2e075b35bb7e.webp" alt="Before: heaved, sunken & mossy">
+          <img class="before" src="https://media.stokeleads.com/demo/copperline/ac28830560bf0fc3.webp" alt="Before: heaved, sunken & mossy">
           <div class="ba-tag b"><b>BEFORE</b>Heaved, sunken & mossy</div>
           <div class="ba-tag a"><b>AFTER</b>Exposed aggregate, proper pitch</div>
           <div class="ba-line"></div>
@@ -762,7 +788,7 @@ footer .brand-logo{height:58px}
         <h3>Pool deck · Liberty Lake</h3><p class="ba-sub">Cracked gray concrete around the pool becomes a barefoot-friendly flagstone deck.</p>
         <div class="ba-box" style="--pos:52%">
           <img src="https://media.stokeleads.com/demo/copperline/1f2979d052941309.webp" alt="After: flagstone stamp, cool-touch">
-          <img class="before" src="https://media.stokeleads.com/demo/copperline/d251d35ca8e00b19.webp" alt="Before: cracked, stained & heaved">
+          <img class="before" src="https://media.stokeleads.com/demo/copperline/0c54841512827e2d.webp" alt="Before: cracked, stained & heaved">
           <div class="ba-tag b"><b>BEFORE</b>Cracked, stained & heaved</div>
           <div class="ba-tag a"><b>AFTER</b>Flagstone stamp, cool-touch</div>
           <div class="ba-line"></div>
@@ -1210,12 +1236,35 @@ runEst();
 
 /* ---- review wall (21 demo reviews, real-photo avatars) ---- */
 var wall=[["Priya N.", "Stamped patio \u00b7 South Hill", "women-21.jpg", "PN", "#c97a3d", 5, "Nov 2026", "Google", "980 sq ft", "They color-matched the stamp to our stone fireplace and it looks like it was always there. Crew was polite, site was clean every single night."], ["Tom W.", "Walkway & steps \u00b7 Liberty Lake", "men-52.jpg", "TW", "#3d6b8e", 5, "Nov 2026", "Google", "540 sq ft", "Our old walkway heaved every winter. Two winters on the new one and it's dead flat. The pitch is right \u2014 no ice sheet at the bottom step anymore."], ["Rachel G.", "Driveway replacement \u00b7 North Spokane", "women-24.jpg", "RG", "#5c7a4a", 5, "Oct 2026", "Google", "1,420 sq ft", "Fixed price, finished in four days, and the foreman texted me a photo of the forms with a tape measure showing five inches. Who does that?"], ["Andre B.", "Pool deck \u00b7 Liberty Lake", "men-14.jpg", "AB", "#7a4a6b", 5, "Oct 2026", "Houzz", "2,310 sq ft", "Barefoot in August and the deck isn't hot. Guests assume it's natural flagstone until I tell them. Best money we've spent on the house."], ["Linda S.", "Heated driveway \u00b7 Mead", "women-29.jpg", "LS", "#8e5a3d", 5, "Sep 2026", "Google", "1,680 sq ft", "I'm 71 and done shoveling. The driveway clears itself and the stamped border is prettier than my old pavers ever were."], ["Chris D.", "Garage slab \u00b7 Spokane Valley", "men-71.jpg", "CD", "#46635a", 5, "Sep 2026", "Google", "960 sq ft", "Six-inch slab, vapor barrier, machine-troweled so smooth I almost don't want to park on it. Shop build starts next spring \u2014 they're pouring that too."], ["Megan F.", "Stamped driveway \u00b7 Spokane Valley", "women-36.jpg", "MF", "#9a5b7a", 5, "Sep 2026", "Google", "1,580 sq ft", "Three bids, and Copperline was the middle one \u2014 but the only one with a real warranty and their own crew. Two years later: zero cracks, zero regrets."], ["Omar H.", "Patio & fire pit \u00b7 South Hill", "men-85.jpg", "OH", "#5a6b8e", 5, "Aug 2026", "Houzz", "1,050 sq ft", "From the design meeting to the first fire in the pit was three weeks. The seat wall, the lighting conduit, the drainage \u2014 they thought of everything before I did."], ["Beth K.", "Driveway & walkway \u00b7 North Spokane", "women-68.jpg", "BK", "#7a6b3d", 5, "Aug 2026", "Google", "1,760 sq ft", "They protected my flower beds like they were their own and re-sodded the edges. The driveway gets compliments; the care is what I'll remember."], ["Dan R.", "Driveway approach \u00b7 Cheney", "men-3.jpg", "DR", "#3d6b8e", 4, "Aug 2026", "Google", "1,240 sq ft", "Docked one star because the pour slipped two days for rain \u2014 then they worked Saturday to catch up. Slab itself is perfect, joints are dead straight."], ["Sofia L.", "Stamped patio \u00b7 Liberty Lake", "women-40.jpg", "SL", "#c97a3d", 5, "Jul 2026", "Houzz", "860 sq ft", "The saw-cut joints line up with the patio doors like it was drawn on graph paper. Our landscaper asked for their number."], ["Greg H.", "Broom-finish driveway \u00b7 Spokane Valley", "men-75.jpg", "GH", "#46635a", 5, "Jul 2026", "Google", "1,260 sq ft", "No upsell, no surprises. Compacted base, five inches, sealed. After the first hard rain there wasn't a puddle anywhere on it."], ["Amy T.", "Front steps & landing \u00b7 South Hill", "women-90.jpg", "AT", "#9a5b7a", 5, "Jul 2026", "Google", "310 sq ft", "Small job, treated like a big one. The new steps match the house and my mom can finally use the front door safely in winter."], ["Victor P.", "Retaining wall & patio \u00b7 Mead", "men-91.jpg", "VP", "#5a6b8e", 5, "Jun 2026", "Google", "1,480 sq ft", "They engineered the wall drainage instead of just stacking blocks. Two spring runoffs later, everything is exactly where they left it."], ["Hannah M.", "Heated walkway \u00b7 North Spokane", "women-50.jpg", "HM", "#5c7a4a", 5, "Jun 2026", "Google", "480 sq ft", "Heated walkway to the mailbox sounded like a luxury until January. Now it's the best line item on the whole remodel."], ["Joe B.", "Shop slab \u00b7 Cheney", "men-18.jpg", "JB", "#8e5a3d", 4, "Jun 2026", "Google", "1,800 sq ft", "Great slab, fair price. Scheduling took a few weeks longer than quoted because they're busy \u2014 worth the wait, just book early."], ["Nina K.", "Pool deck resurface \u00b7 Liberty Lake", "women-53.jpg", "NK", "#7a4a6b", 5, "May 2026", "Houzz", "1,920 sq ft", "Cool-touch finish is real. Kids run from the pool to the house barefoot in July and nobody's doing the hot-concrete dance."], ["Sam O.", "Driveway replacement \u00b7 South Hill", "men-29.jpg", "SO", "#3d6b8e", 5, "May 2026", "Google", "1,540 sq ft", "Daily photos, a foreman who answers texts, and a final walkthrough where they pointed out things I never would have caught. Rare."], ["Grace W.", "Exposed aggregate entry \u00b7 Spokane Valley", "women-60.jpg", "GW", "#c97a3d", 5, "May 2026", "Google", "420 sq ft", "The aggregate sparkles after rain and the pitch sends water to the lawn instead of the garage. Neighbors keep slowing down."], ["Paul D.", "Stamped driveway \u00b7 Mead", "men-36.jpg", "PD", "#46635a", 5, "Apr 2026", "Google", "1,690 sq ft", "They invited me to measure the forms \u2014 five inches everywhere, six on the approach, exactly like the contract said. Sold for life."], ["Ruth E.", "Patio & seat wall \u00b7 North Spokane", "women-63.jpg", "RE", "#9a5b7a", 5, "Apr 2026", "Houzz", "920 sq ft", "At 68 I wanted one project done right and never touched again. The 20-year warranty in writing is why I chose them over the low bid."]];
+/* finished-project photos on some reviews: [file, alt] — 1 photo full-width, 2-3 stacked */
+var wallPhotos={
+ 0:[["patio-pergola-fire-pit.webp","Finished stamped patio with pergola and fire pit at dusk"],["review-patio-detail.webp","Close-up of the stamped patio and fire pit"]],
+ 1:[["walkway-exposed-aggregate-steps.webp","Finished exposed aggregate walkway and front steps"]],
+ 3:[["pool-deck-stamped.jpg","Finished flagstone-stamped pool deck"],["review-pool-detail.webp","Close-up of the flagstone stamp pattern by the pool"],["closeup-hand-stamping-wet-concrete.webp","Hand-stamping detail in the wet concrete"]],
+ 4:[["heated-driveway-winter.webp","Heated driveway melting snow clear in winter"]],
+ 5:[["flatwork-commercial-joints.webp","Finished garage slab with clean saw-cut joints"]],
+ 6:[["driveway-stamped-border-street.webp","Finished stamped driveway with dark border from the street"],["review-driveway-detail.webp","Close-up of the stamped border pattern"]],
+ 8:[["driveway-curved-ashlar-slate.webp","Finished curved ashlar slate driveway at golden hour"]],
+ 10:[["review-patio-pergola.webp","Stamped patio seating under the pergola"]],
+ 11:[["driveway-aerial-broom-finish.webp","Finished broom-finish driveway from above"]],
+ 12:[["review-walkway-detail.webp","Finished front steps and exposed aggregate walkway"]],
+ 14:[["review-heated-detail.webp","Snow melting off the heated walkway"]],
+ 17:[["driveway-dusk-three-car-garage.webp","Finished stamped driveway in front of a three-car garage at dusk"],["crew-pouring-driveway.webp","The crew pouring the driveway, mid-job"]]
+};
+wall.push(["Carol T.","Driveway replacement · South Hill","women-56.jpg","CT","#46635a",5,"Mar 2026","Google","1,310 sq ft",""]);
 function stars(n){var out="";for(var i=0;i<5;i++)out+=(i<n?"★":"☆");return out;}
-$("#wall").innerHTML=wall.map(function(r){
-  return '<article class="rcard"><div class="top"><span class="avatar" style="background:'+r[4]+'">'+r[3]+
+$("#wall").innerHTML=wall.map(function(r,i){
+  var ph=wallPhotos[i],photos="";
+  if(ph) photos='<div class="rphotos n'+ph.length+'">'+ph.map(function(p){
+    return '<span class="rph"><img src="assets/'+p[0]+'" alt="'+p[1]+'"></span>';
+  }).join("")+'</div>';
+  var body=r[9]?'<p>“'+r[9]+'”</p>':'<p class="rating-only">Rating only — this reviewer didn\'t leave written feedback.</p>';
+  return '<article class="rcard"><span class="stars" aria-label="'+r[5]+' out of 5 stars">'+stars(r[5])+'</span>'+
+    body+photos+
+    '<div class="who-row"><span class="avatar" style="background:'+r[4]+'">'+r[3]+
     '<img src="assets/avatars/'+r[2]+'" alt="" loading="lazy" onerror="this.remove()"></span>'+
-    '<div><b>'+r[0]+'</b><div class="meta">'+r[1]+' · '+r[6]+'</div></div><span class="stars" style="margin-left:auto" aria-label="'+r[5]+' out of 5 stars">'+stars(r[5])+'</span></div>'+
-    '<p>“'+r[9]+'”</p><div class="foot"><span class="src"><span class="g">'+(r[7]==="Google"?"G":"h")+'</span> '+r[7]+' review</span><span>✓ Verified job · '+r[8]+'</span></div></article>';
+    '<div><b>'+r[0]+'</b><div class="meta">'+r[1]+'</div></div></div>'+
+    '<div class="foot"><span class="src"><span class="g">'+(r[7]==="Google"?"G":"h")+'</span> '+r[7]+' · '+r[6]+'</span><span>✓ Verified job · '+r[8]+'</span></div></article>';
 }).join("");
 })();
 </script>
